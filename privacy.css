@@ -20,13 +20,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-
 h1 { font-size: clamp(26px, 6vw, 32px); line-height: 1.35; margin: 0 0 12px; font-weight: 650; }
 h2 { font-size: 19px; line-height: 1.5; margin: 0 0 10px; font-weight: 600; }
 p { margin: 0 0 12px; }
-.metadata { display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--muted); font-size: 14px; margin: 0 0 18px; }
-.metadata dd { margin: 0; }
+.metadata { display: grid; grid-template-columns: fit-content(55%) minmax(0, 1fr); gap: 6px 12px;
+  color: var(--muted); font-size: 14px; line-height: 1.5; margin: 0; }
+.metadata dt { font-weight: 400; }
+.metadata dd { margin: 0; font-variant-numeric: tabular-nums; }
 .draft { background: var(--notice); color: var(--muted); border-radius: 10px; padding: 14px 16px; font-size: 14px; }
 .summary { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 32px; }
 .summary p:last-child, section p:last-child { margin-bottom: 0; }
 section { margin: 0 0 30px; scroll-margin-top: 20px; }
-#contact dl { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin: 16px 0 0; }
+#contact dl { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px; margin: 16px 0 0; }
 dt { font-weight: 600; font-size: 14px; }
 dd { margin: 0 0 12px; color: var(--muted); }
 dd:last-child { margin-bottom: 0; }
